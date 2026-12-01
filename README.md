@@ -4,14 +4,14 @@ Material abierto del curso de [JMD Learning](https://jmd-learn.online): cada ses
 
 > Opus 5.5 con un plan de $20. Un solo proyecto de punta a punta, un dashboard BI con IA (DuckDB + API + frontend + chat que convierte preguntas en SQL), construido midiendo tokens en cada paso. Cuatro sesiones en vivo los domingos 15, 22 y 29 de noviembre y 6 de diciembre de 2026, de 2:00 a 3:00 p.m. (hora de Lima), por Zoom.
 
-**4 sesiones** · 3 dictadas · 2 con grabación · 1 con video resumen
+**4 sesiones** · 3 dictadas · 2 con grabación · 2 con video resumen
 
 ## Sesiones
 
 | # | Grupo | Fecha (hora de Lima) | Sesión | Grabación | Videos |
 |---|---|---|---|---|---|
 | 1 | Grupo 2 | dom 15 nov 2026, 2:00 p. m. | [Sesión 1 · Presupuesto de tokens](#ccp2-01) | [▶ ver](https://us06web.zoom.us/rec/share/AfnD2DbZcwTqcBH9dYAlFg87i_TijIj9XY9q6UhUarwB6d_XJYUQvBYU9Hv7SD0p.0XQ_3XCTIFU6d3lm?pwd=DA9dXgrYFb45s5yjHgAAIAAAAFekUeyGgukPq968DRCSvJbaoJtbWVZ0R0K3przTk3XTgWoXeC43_GkP0DAmQaoyXjAwMDAwNA) | 1 |
-| 2 | Grupo 2 | dom 22 nov 2026, 2:00 p. m. | [Sesión 2 · Conducir a Claude para hacer un tablero](#ccp2-02) | [▶ ver](https://us06web.zoom.us/rec/share/hoMOxo_SxonDGFIeppWXU89Jh1Fq_w6zcFtqkWPLivJDgQcT-R1Dd5nn7apIPCH0.RAd7AQ4nUmHzT1mA?pwd=DKEr8vqZj0-bsd_75AAAIAAAALNTK3QXY91tRGi2mUKAu7cDvZisXkyZEe9cmW2ONnId39ts-a5mdTLkAbRuGTCxADAwMDAwNA) | — |
+| 2 | Grupo 2 | dom 22 nov 2026, 2:00 p. m. | [Sesión 2 · Conducir a Claude para hacer un tablero](#ccp2-02) | [▶ ver](https://us06web.zoom.us/rec/share/hoMOxo_SxonDGFIeppWXU89Jh1Fq_w6zcFtqkWPLivJDgQcT-R1Dd5nn7apIPCH0.RAd7AQ4nUmHzT1mA?pwd=DKEr8vqZj0-bsd_75AAAIAAAALNTK3QXY91tRGi2mUKAu7cDvZisXkyZEe9cmW2ONnId39ts-a5mdTLkAbRuGTCxADAwMDAwNA) | 2 |
 | 3 | Grupo 2 | dom 29 nov 2026, 2:00 p. m. | [Sesión 3 · Tu cerebro externo: Claude con memoria, sin programar](#ccp2-03) | — | — |
 | 4 | Grupo 2 | dom 6 dic 2026, 2:00 p. m. | [Sesión 4 · Pruebas medidas y despliegue](#ccp2-04) | próxima | — |
 
@@ -45,6 +45,8 @@ Lo que aprendes:
 ▶ **Grabación:** [ver en Zoom](https://us06web.zoom.us/rec/share/hoMOxo_SxonDGFIeppWXU89Jh1Fq_w6zcFtqkWPLivJDgQcT-R1Dd5nn7apIPCH0.RAd7AQ4nUmHzT1mA?pwd=DKEr8vqZj0-bsd_75AAAIAAAALNTK3QXY91tRGi2mUKAu7cDvZisXkyZEe9cmW2ONnId39ts-a5mdTLkAbRuGTCxADAwMDAwNA) · código `sQXmFf+2`
 
 🎬 **Videos:**
+- [Resumen en 1 minuto](https://github.com/davrv93/curso-claude-code-pro/releases/download/videos/ccp2-02-resumen-1min.mp4)
+- [Paso a paso](https://github.com/davrv93/curso-claude-code-pro/releases/download/videos/ccp2-02-paso-a-paso.mp4)
 - [Video · cómo instalar el plugin Research Academy en claude.ai (1 min, trae el panel Tablero)](claude-code-pro-2/materials/web/instalar-research-academy.mp4)
 
 📂 **Material:**
